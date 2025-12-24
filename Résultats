@@ -1,0 +1,80 @@
+C:\Users\Microsoft\PyCharmMiscProject\.venv\Scripts\python.exe C:\Users\Microsoft\Desktop\python\TP9\main.py
+
+=== Boutique CLI ===
+1. Ajouter produit
+2. Lister produits
+3. Ajouter client
+4. Lister clients
+5. Rechercher client par email
+6. Modifier prix produit
+0. Quitter
+Choix : 2
+Produit(id=11, nom=HP, prix=6000.0)
+
+=== Boutique CLI ===
+1. Ajouter produit
+2. Lister produits
+3. Ajouter client
+4. Lister clients
+5. Rechercher client par email
+6. Modifier prix produit
+0. Quitter
+Choix : 3
+ID client: 123
+Nom client: AYOUB
+Email client: AYOUB@GMAIL.COM
+
+=== Boutique CLI ===
+1. Ajouter produit
+2. Lister produits
+3. Ajouter client
+4. Lister clients
+5. Rechercher client par email
+6. Modifier prix produit
+0. Quitter
+Choix : 4
+Client(id=123, nom=AYOUB, email=AYOUB@GMAIL.COM)
+
+=== Boutique CLI ===
+1. Ajouter produit
+2. Lister produits
+3. Ajouter client
+4. Lister clients
+5. Rechercher client par email
+6. Modifier prix produit
+0. Quitter
+Choix : 5
+Email à rechercher: AYOUB@GMAIL.COM
+Client(id=123, nom=AYOUB, email=AYOUB@GMAIL.COM)
+
+=== Boutique CLI ===
+1. Ajouter produit
+2. Lister produits
+3. Ajouter client
+4. Lister clients
+5. Rechercher client par email
+6. Modifier prix produit
+0. Quitter
+Choix : 6
+ID produit: 11
+Nouveau prix: 7000
+
+=== Boutique CLI ===
+1. Ajouter produit
+2. Lister produits
+3. Ajouter client
+4. Lister clients
+5. Rechercher client par email
+6. Modifier prix produit
+0. Quitter
+Choix : 2
+Produit(id=11, nom=HP, prix=7000.0)
+
+=== Boutique CLI ===
+1. Ajouter produit
+2. Lister produits
+3. Ajouter client
+4. Lister clients
+5. Rechercher client par email
+6. Modifier prix produit
+0. Quitter
